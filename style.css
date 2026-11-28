@@ -1,0 +1,108 @@
+body {
+  font-family: Arial;
+  margin: 0;
+}
+
+/* Header and menu (Flexbox) */
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(192, 149, 71);
+  color: rgb(0, 0, 0);
+  padding: 20px;
+}
+
+nav {
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+}
+
+main {
+  padding: 20px;
+}
+
+/* Categories (Flexbox) */
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.categories li {
+  background-color: orange;
+  padding: 10px;
+}
+
+/* Restaurants (Grid) - 1 column on phone */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+}
+
+.grid li {
+  container-type: inline-size;
+}
+
+article {
+  border: 1px solid gray;
+  padding: 20px;
+  text-align: center;
+}
+
+article span {
+  font-size: 50px;
+}
+
+/* Hover effect */
+article:hover {
+  background-color: lightyellow;
+}
+
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+a:focus, input:focus {
+  outline: 3px solid blue;
+}
+
+/* Tablet */
+@media (min-width: 600px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Desktop */
+@media (min-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+
+/* Container query: wide card puts picture beside text */
+@container (min-width: 350px) {
+  article {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    text-align: left;
+  }
+}
